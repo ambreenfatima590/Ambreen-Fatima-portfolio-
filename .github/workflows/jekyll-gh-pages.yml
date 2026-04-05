@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ambreen Fatima | International Science Teacher</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#6a11cb,#2575fc,#ff416c,#000000);
+}
+
+header{
+background:linear-gradient(90deg,#6a11cb,#ff416c,#2575fc);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+header img.banner{
+width:100%;
+max-height:300px;
+object-fit:cover;
+border-radius:10px;
+}
+
+nav{
+background:#000;
+color:white;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff416c;
+}
+
+section{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+h2{
+color:#6a11cb;
+}
+
+button{
+background:linear-gradient(90deg,#6a11cb,#ff416c);
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:8px;
+margin:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:linear-gradient(90deg,#2575fc,#000000);
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 15px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<!-- IMPORTANT: yahan apni uploaded image ka naam likho -->
+<img class="banner" src="image.jpg">
+
+<h1>Ambreen Fatima</h1>
+<p>International Science Teacher</p>
+<p>Biology | Chemistry | Physics</p>
+<p>O Level | A Level | IGCSE | GCSE | IB DP</p>
+<p><b>English Spoken Instructor</b></p>
+
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Subjects</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+
+<div class="card">
+<h2>About Me</h2>
+<p>Professional Science teacher with 7 years experience teaching international students.</p>
+</div>
+
+<div class="card">
+<h2>Subjects</h2>
+<p style="color:green"><b>Biology</b> – Conceptual & diagrams</p>
+<p style="color:blue"><b>Chemistry</b> – Reactions & numericals</p>
+<p style="color:red"><b>Physics</b> – Concepts & problem solving</p>
+</div>
+
+<div class="card">
+<h2>Certificates</h2>
+<p>✔ Teaching Certifications</p>
+<p>✔ International Curriculum Experience</p>
+<p>✔ Online Teaching Expertise</p>
+</div>
+
+<div class="card">
+<h2>Student & Parent Reviews</h2>
+<p>⭐⭐⭐⭐⭐ "Excellent teaching style" – UK Student</p>
+<p>⭐⭐⭐⭐⭐ "Highly professional" – UAE Parent</p>
+<p>⭐⭐⭐⭐⭐ "Top grades achieved" – Canada Student</p>
+<p>⭐⭐⭐⭐⭐ "Very clear explanations and supportive teacher." – Australia Student</p>
+</div>
+
+<div class="card" style="text-align:center;">
+<h2>My Teaching Impact</h2>
+<p><b>7+ Years Experience</b></p>
+<p><b>100+ Students</b></p>
+<p><b>5 Countries</b></p>
+</div>
+
+<!-- FINAL BUTTON SECTION -->
+<div style="text-align:center;margin:30px;">
+
+<h2>Start Your Learning Journey Today</h2>
+
+<a href="https://wa.me/923279725563">
+<button style="font-size:18px;padding:14px 28px;animation:pulse 1.5s infinite;">
+Book Your First Class
+</button>
+</a>
+
+<br>
+
+<a href="mailto:chemistaf2@gmail.com"><button>Email</button></a>
+<a href="https://www.instagram.com/ms.sciences?igsh=MW5yZzc2bTRxdGJvcw=="><button>Instagram</button></a>
+<a href="https://www.facebook.com/share/18DTKo4sw2/"><button>Facebook</button></a>
+
+</div>
+
+</section>
+
+<a class="whatsapp-float" href="https://wa.me/923279725563">Chat</a>
+
+<footer>
+<p>© Ambreen Fatima | International Science Teacher</p>
+</footer>
+
+</body>
+</html>
